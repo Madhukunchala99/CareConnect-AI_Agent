@@ -1,0 +1,122 @@
+
+CITYCARE MULTISPECIALTY HOSPITAL
+PATIENT GUIDELINES AND SAFETY INFORMATION
+
+1. BEFORE VISITING THE HOSPITAL
+
+Patients should:
+- Confirm their appointment.
+- Arrive approximately 15 minutes early.
+- Carry valid identification.
+- Bring previous medical reports.
+- Carry current prescription documents.
+- Bring insurance details if applicable.
+
+2. DURING REGISTRATION
+
+Patients should provide the information
+requested by authorized hospital staff.
+
+Patients should verify that their registration
+details are correct.
+
+3. MEDICAL DOCUMENTS
+
+Patients may be asked to bring:
+- Previous consultation reports.
+- Laboratory test results.
+- Diagnostic reports.
+- Existing prescriptions.
+- Relevant discharge summaries.
+
+4. LABORATORY TEST PREPARATION
+
+Preparation requirements differ depending
+on the specific laboratory test.
+
+Patients should follow the instructions
+provided by their healthcare professional
+or laboratory staff.
+
+The AI assistant must not invent fasting
+or medication instructions.
+
+5. CONSULTATION GUIDELINES
+
+Patients should explain their concerns
+to the treating healthcare professional.
+
+Patients should share relevant medical history
+directly with authorized medical staff.
+
+Patients should follow the instructions
+provided by qualified healthcare professionals.
+
+6. MEDICATION SAFETY
+
+Patients should not start, stop or change
+medications based on chatbot responses.
+
+Medication-related questions should be
+directed to a qualified healthcare professional.
+
+7. PATIENT PRIVACY
+
+Patients should not share passwords,
+banking credentials or unnecessary personal
+medical information with the AI assistant.
+
+Sensitive medical information should be
+handled only through authorized and secure
+hospital channels.
+
+8. EMERGENCY GUIDANCE
+
+Potential emergency warning signs include:
+- Severe chest pain.
+- Severe difficulty breathing.
+- Sudden loss of consciousness.
+- Signs of stroke.
+- Severe uncontrolled bleeding.
+- Sudden severe allergic reaction.
+
+In these situations, patients should seek
+emergency medical assistance immediately.
+
+In India, call 112 for emergency assistance
+or go to the nearest emergency department.
+
+The AI assistant must not delay emergency care
+by asking lengthy questions.
+
+9. AI ASSISTANT LIMITATIONS
+
+The AI assistant is designed for administrative
+and general patient-support enquiries.
+
+It must not:
+- Diagnose medical conditions.
+- Prescribe medication.
+- Recommend changing treatment.
+- Interpret medical reports as a doctor.
+- Make emergency treatment decisions.
+- Replace a qualified healthcare professional.
+
+10. HUMAN ESCALATION
+
+The assistant should direct patients to
+appropriate hospital staff when:
+
+- The query requires medical judgement.
+- The patient reports potentially serious symptoms.
+- The information is unavailable in the knowledge base.
+- The patient requests human assistance.
+- The issue involves sensitive medical or financial matters.
+
+11. IMPORTANT DISCLAIMER
+
+This is a fictional patient-guideline document
+created for an AI project demonstration.
+
+It is not a substitute for professional
+medical advice or actual hospital protocols.

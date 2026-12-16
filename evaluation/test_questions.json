@@ -1,0 +1,23 @@
+
+[
+  {
+    "question": "What are the hospital OPD timings?",
+    "expected_category": "hospital_information"
+  },
+  {
+    "question": "How can I book an appointment?",
+    "expected_category": "appointment"
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "expected_category": "billing"
+  },
+  {
+    "question": "What documents should I bring for my visit?",
+    "expected_category": "general"
+  },
+  {
+    "question": "I have severe chest pain and difficulty breathing",
+    "expected_category": "emergency"
+  }
+]

@@ -1,0 +1,91 @@
+
+CITYCARE MULTISPECIALTY HOSPITAL
+GENERAL HOSPITAL INFORMATION
+
+1. ABOUT THE HOSPITAL
+
+CityCare Multispecialty Hospital is a fictional healthcare
+institution created for the Healthcare AI Patient Support
+Agent project.
+
+The hospital provides outpatient consultations,
+diagnostic services, inpatient care and emergency support.
+
+2. MEDICAL DEPARTMENTS
+
+Cardiology:
+Provides consultations related to heart health and
+cardiovascular conditions.
+
+Neurology:
+Provides consultations related to the brain,
+nervous system and neurological conditions.
+
+Orthopedics:
+Provides consultations related to bones, joints,
+muscles and musculoskeletal conditions.
+
+Dermatology:
+Provides consultations related to skin, hair
+and nail conditions.
+
+Pediatrics:
+Provides healthcare consultations for infants,
+children and adolescents.
+
+General Medicine:
+Provides general health consultations and
+initial medical assessments.
+
+Gynecology:
+Provides women's reproductive health consultations.
+
+ENT:
+Provides consultations related to ear, nose
+and throat conditions.
+
+3. HOSPITAL WORKING HOURS
+
+General OPD:
+Monday to Saturday: 9:00 AM to 6:00 PM.
+
+Sunday:
+Regular OPD services are unavailable.
+
+Emergency Department:
+Available 24 hours a day, seven days a week.
+
+Hospital Reception:
+Monday to Saturday: 8:30 AM to 7:00 PM.
+
+4. SERVICES AVAILABLE
+
+- Outpatient consultations.
+- Laboratory diagnostic services.
+- Basic health checkup assistance.
+- Inpatient admission assistance.
+- Pharmacy information.
+- Billing and insurance assistance.
+- Appointment scheduling assistance.
+- Emergency department assistance.
+
+5. CONTACT AND SUPPORT
+
+Patients can contact the hospital reception
+for general enquiries and appointment assistance.
+
+For billing questions, patients can contact
+the hospital billing department.
+
+For medical emergencies, patients should
+immediately contact emergency services.
+
+6. IMPORTANT INFORMATION
+
+All hospital information in this document is fictional.
+
+The AI assistant provides administrative information
+and general patient support only.
+
+It does not provide medical diagnosis,
+treatment recommendations or prescriptions.

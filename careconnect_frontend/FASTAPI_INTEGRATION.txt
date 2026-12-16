@@ -1,0 +1,34 @@
+CARECONNECT FRONTEND INTEGRATION
+
+This project is already wired to serve this folder from app/main.py.
+
+Expected layout:
+Support_Agent_FastAPI/
+├── app/
+│   └── main.py
+├── careconnect_frontend/
+│   ├── index.html
+│   └── static/
+│       ├── styles.css
+│       └── app.js
+└── ...
+
+The FastAPI application serves:
+- GET /             -> careconnect_frontend/index.html
+- GET /static/*     -> frontend CSS and JavaScript
+- POST /chat        -> existing LangGraph + RAG + Gemini agent
+- GET /health       -> health status
+
+The browser calls POST /chat on the same origin, so no CORS configuration is needed.
+
+Start from the project root:
+python -m uvicorn app.main:app --reload --port 8000
+
+Then open http://127.0.0.1:8000.
+
+The chat response uses the existing API fields: response, sources, priority,
+category and latency_ms. The website's quick links are demonstration navigation,
+not real appointment booking or hospital directory services.
+
+Never include .env, API keys, .venv, .git or generated data/chroma_db in a public
+source archive or Git repository.
