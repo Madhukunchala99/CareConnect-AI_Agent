@@ -9,6 +9,19 @@ The system combines **Google Gemini, LangChain, LangGraph, ChromaDB and FastAPI*
 
 It also incorporates emergency query detection and conditional agent routing to prioritise potentially urgent requests.
 
+## 🚀 Live Deployment
+
+**Live Backend:** https://careconnect-ai-agent.onrender.com
+
+**API Documentation:** https://careconnect-ai-agent.onrender.com/docs
+
+**Deployment Platform:** Render
+
+**Backend:** FastAPI
+
+The backend is deployed as a Render Web Service and uses Google Gemini for AI-powered healthcare responses.
+
+
 ---
 
 ## 📌 Table of Contents
